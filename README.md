@@ -1,3 +1,5 @@
+**Written in 2020. No longer maintained. Kept for reference.**
+
 # Fratomic
 
 An awesome starter point for your Fractal UI component library.
